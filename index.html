@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clicker Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="background">
+        <div id="cardContent">
+            <div class="container" id="top">
+                    <div id="moneyCounter"></div>
+                <div class="container" id="buttonContainer">
+                    <button onclick="getMoney()" id="moneyButton">Click Me For Money!</button>
+                </div>
+            </div>
+            <div class="leftColumn">
+                <button onclick="increaseMoneyPerClick(50, 2, twoPerClick)" class="shop" id="twoPerClick">Increase Income to $2/click</button>
+                <button onclick="increaseMoneyPerClick(800, 10, tenPerClick)" class="shop" id="tenPerClick">Increase Income to $10/click</button>
+                <button onclick="increaseMoneyPerClick(10000, 100, hundredPerClick)" class="shop" id="hundredPerClick">Increase Income to $100/click</button>
+                <button onclick="increaseMoneyPerClick(100000, 500, fiveHundredPerClick)" class="shop" id="fiveHundredPerClick">Increase Income to $500/click</button>
+            </div>
+            <div class="rightColumn">
+                <button onclick="increaseMultiplierPerClick(100, 2.5, xTwoPointFive)" class="shop" id="xTwoPointFive">Increase Multiplier to x2.5</button>
+                <button onclick="increaseMultiplierPerClick(2000, 5, xFive)" class="shop" id="xFive">Increase Multiplier to x5</button>
+                <button onclick="increaseMultiplierPerClick(10000, 7.5, xSevenPointFive)" class="shop" id="xSevenPointFive">Increase Multiplier to x7.5</button>
+                <button onclick="increaseMultiplierPerClick(100000, 10, xTen)" class="shop" id="xTen">Increase Multiplier to x10</button>
+            </div>
+            <button onclick="youWin(1000000)" id="Win">Win!!</button>
+        </div>
+    </div>
+
+    <script src="javascript.js"></script>
+</body>
+</html>
